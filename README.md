@@ -35,6 +35,12 @@ Windows PowerShell: use `py -m venv .venv`, replace `.venv/bin/python` with `.\.
 
 [Actual MCP transcript](docs/mcp-demo.txt) records a local Python 3.12/MCP SDK 1.29 test of all five tools after installing the three wheels. Independent installed-wheel test totals: ChangeBrief 38, ContractDesk 10, SBOMRuleLedger 12. [Hosted CI](https://github.com/harsh-h4x/EnterpriseOps-MCP/actions/runs/51984189463) passed all four Linux/Windows Python 3.11/3.12 jobs, including the real MCP demo. Native Windows testing beyond hosted CI has not been independently verified.
 
+## See the actual demo
+
+![Captured terminal output demonstrating all three installed MCP servers and five tools on synthetic fixtures](docs/demo/terminal.png)
+
+[Silent terminal replay (GIF)](docs/demo/terminal-replay.gif) · [Reproduce the recorded run and review its limitations](docs/demo/README.md). Both visuals are rendered from actual captured stdout, not live GUI footage.
+
 ## Skill packages
 
 The independent skills under `skills/` each contain root SKILL.md, installation directions, an MCP config template, MIT license and the corresponding pure-Python wheel. They are ready for owner review as free portable skills; marketplace listing and acceptance are not claimed. User-configured agents retain control over what is sent to a model provider.
