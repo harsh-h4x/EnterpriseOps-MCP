@@ -1,2 +1,46 @@
-# EnterpriseOps-MCP
-Three read-only local MCP tools for change readiness, JSON contract validation and SBOM license policy review
+<div align="center"><img src="assets/enterpriseops-banner.svg" alt="EnterpriseOps: read-only decision support" width="100%"></div>
+
+# EnterpriseOps MCP Suite
+
+**Three independent Python libraries that give IT agents deterministic decision support.** Each also provides a standalone CLI and local stdio MCP server. Start with supplied synthetic examples. No hosted service, production access, cloud credentials or autonomous actions are required.
+
+| Tool | Job it solves | MCP capabilities |
+|---|---|---|
+| [ChangeBrief](packages/changebrief) | Review change-request documentation for missing checks, rollback details and ownership. | Schema, assessment |
+| [ContractDesk](packages/contractdesk) | Validate supplied JSON records and review structural contract drift without exposing record values. | Validation, diff |
+| [SBOMRuleLedger](packages/sbom-rule-ledger) | Summarize declared software licenses against explicit allow/deny rules, flag uncertainty. | License counts and decision |
+
+For enterprise adoption, a human owns every actual change, contract approval and license judgment. These tools report evidence gaps and bounded results; they do not certify compliance or grant authorization.
+
+## Local install (Python 3.11+ recommended for the full suite)
+
+Download this distribution, extract it and create an environment:
+
+```sh
+python -m venv .venv
+.venv/bin/python -m pip install "mcp>=1.29,<2" "pydantic>=2.11,<3"
+.venv/bin/python -m pip install wheels/*.whl
+.venv/bin/python examples/suite_demo.py
+```
+
+Windows PowerShell: use `py -m venv .venv`, replace `.venv/bin/python` with `.\.venv\Scripts\python.exe`, and give pip the three wheel filenames individually. Installation of dependencies may need internet; server runtime is local. Each package has its own README and source directory. No official registry release is claimed for these three new packages.
+
+## Try the workflow
+
+- Assess a fictional request; missing information prevents a documentation-ready result, and even a complete result always has `approval_granted:false`.
+- Validate a fictional record batch: two records, one invalid record, two violations. Diff the next contract: one optional field.
+- Review supplied synthetic CycloneDX inventory: one allowed, one denied, one unknown. Unknown requires review.
+
+[Actual MCP transcript](docs/mcp-demo.txt) records a local Python 3.12/MCP SDK 1.29 test of all five tools after installing the three wheels. Independent installed-wheel test totals: ChangeBrief 38, ContractDesk 10, SBOMRuleLedger 12. Hosted CI and native Windows have not been verified.
+
+## Skill packages
+
+The independent skills under `skills/` each contain root SKILL.md, installation directions, an MCP config template, MIT license and the corresponding pure-Python wheel. They are ready for owner review as free portable skills; marketplace listing and acceptance are not claimed. User-configured agents retain control over what is sent to a model provider.
+
+## Security boundaries
+
+- MCP handlers take explicit bounded JSON text, never filesystem paths or URLs.
+- The CLI reads only explicit local inputs; use regular files under your control.
+- Outputs are deterministic and designed to minimize unnecessary data exposure, not to guarantee private processing. Do not supply secret or sensitive data to an agent.
+- No network scanning, remote access, remediation, shell execution, remote tool calls, or changes to production.
+- These are MIT-licensed early previews, not enterprise-certified products. AI-assisted development; human owner review and independent operational validation are recommended.

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "contractdesk-mcp"
+version = "0.1.0"
+description = "Bounded local JSON contract validation and structural drift review"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Harsh Sharma"}]
+dependencies = []
+[project.optional-dependencies]
+mcp = ["mcp>=1.29,<2"]
+[project.scripts]
+contractdesk = "contractdesk:main"
+contractdesk-mcp = "contractdesk:mcp_main"
+[tool.setuptools]
+py-modules = ["contractdesk"]

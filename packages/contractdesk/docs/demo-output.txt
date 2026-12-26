@@ -1,0 +1,7 @@
+ContractDesk synthetic preview (Python 3.12.16, MCP 1.29.0)
+$ contractdesk validate --contract examples/contract.json --records examples/records.json
+{"errors": [{"code": "type_mismatch", "count": 1, "path": ["record_id"]}, {"code": "unknown_property", "count": 1, "path": []}], "invalid_records": 1, "omitted_buckets": 0, "records": 2, "violations": 2}
+Exit: 1
+$ contractdesk diff --before examples/contract.json --after examples/contract-next.json
+{"changes": 1, "entries": [{"code": "property_added_optional", "count": 1, "path": ["notes"]}], "omitted_buckets": 0}
+Exit: 1

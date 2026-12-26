@@ -1,0 +1,8 @@
+changebrief-mcp tools: assess_change, change_request_schema
+assess_change {"advisory_count": 0, "approval_granted": false, "change_id": "DEMO-0002", "findings": [], "limitation": "Documentation completeness only; evidence is unverified and human review is mandatory.", "policy_version": "1.0", "required_gap_count": 0, "schema_version": "1.0", "status": "review_ready_documentation"}
+contractdesk-mcp tools: diff_contracts, validate_records
+validate_records {"errors": [{"code": "type_mismatch", "count": 1, "path": ["record_id"]}, {"code": "unknown_property", "count": 1, "path": []}], "invalid_records": 1, "omitted_buckets": 0, "records": 2, "violations": 2}
+diff_contracts {"changes": 1, "entries": [{"code": "property_added_optional", "count": 1, "path": ["notes"]}], "omitted_buckets": 0}
+sbom-rule-ledger-mcp tools: summarize_licenses
+summarize_licenses {"counts": {"allow": 1, "deny": 1, "unknown": 1}, "decision": "deny", "format": "CycloneDX", "schema_version": 1, "total": 3, "warning": "User-supplied claims only; not legal advice or complete SBOM validation."}
+PASS: three installed servers, five tools, expected decisions; no production actions.

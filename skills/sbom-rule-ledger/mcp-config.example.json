@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sbom-rule-ledger": {
+      "command": "/absolute/path/to/.venv/bin/sbom-rule-ledger-mcp",
+      "args": []
+    }
+  }
+}

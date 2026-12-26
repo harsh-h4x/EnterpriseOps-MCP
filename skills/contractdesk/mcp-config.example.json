@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "contractdesk": {
+      "command": "/absolute/path/to/.venv/bin/contractdesk-mcp",
+      "args": []
+    }
+  }
+}

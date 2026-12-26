@@ -1,0 +1,15 @@
+{
+  "type": "object",
+  "properties": {
+    "record_id": {
+      "type": "integer"
+    },
+    "ready": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "record_id",
+    "ready"
+  ]
+}

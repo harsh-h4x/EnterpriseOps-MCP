@@ -1,0 +1,1 @@
+{"errors": [{"code": "type_mismatch", "count": 1, "path": ["record_id"]}, {"code": "unknown_property", "count": 1, "path": []}], "invalid_records": 1, "omitted_buckets": 0, "records": 2, "violations": 2}

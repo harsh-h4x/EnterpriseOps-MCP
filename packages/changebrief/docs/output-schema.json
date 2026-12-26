@@ -1,0 +1,111 @@
+{
+  "$defs": {
+    "Finding": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "title": "Code",
+          "type": "string"
+        },
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "category": {
+          "enum": [
+            "documentation",
+            "rollback",
+            "validation",
+            "evidence",
+            "coordination"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "level": {
+          "enum": [
+            "required",
+            "advisory"
+          ],
+          "title": "Level",
+          "type": "string"
+        },
+        "message": {
+          "title": "Message",
+          "type": "string"
+        }
+      },
+      "required": [
+        "code",
+        "path",
+        "category",
+        "level",
+        "message"
+      ],
+      "title": "Finding",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "policy_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Policy Version",
+      "type": "string"
+    },
+    "change_id": {
+      "title": "Change Id",
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "documentation_gaps",
+        "review_ready_documentation"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "approval_granted": {
+      "const": false,
+      "default": false,
+      "title": "Approval Granted",
+      "type": "boolean"
+    },
+    "required_gap_count": {
+      "title": "Required Gap Count",
+      "type": "integer"
+    },
+    "advisory_count": {
+      "title": "Advisory Count",
+      "type": "integer"
+    },
+    "findings": {
+      "items": {
+        "$ref": "#/$defs/Finding"
+      },
+      "title": "Findings",
+      "type": "array"
+    },
+    "limitation": {
+      "default": "Documentation completeness only; evidence is unverified and human review is mandatory.",
+      "title": "Limitation",
+      "type": "string"
+    }
+  },
+  "required": [
+    "change_id",
+    "status",
+    "required_gap_count",
+    "advisory_count",
+    "findings"
+  ],
+  "title": "Assessment",
+  "type": "object"
+}

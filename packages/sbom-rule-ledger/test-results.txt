@@ -1,0 +1,23 @@
+test_allow (test_ledger.Core.test_allow) ... ok
+test_bad_doc (test_ledger.Core.test_bad_doc) ... ok
+test_bad_identity (test_ledger.Core.test_bad_identity) ... ok
+test_bad_policy (test_ledger.Core.test_bad_policy) ... ok
+test_both_examples (test_ledger.Core.test_both_examples) ... ok
+test_bounds (test_ledger.Core.test_bounds) ... ok
+test_cdx_nested (test_ledger.Core.test_cdx_nested) ... ok
+test_denied_evidence (test_ledger.Core.test_denied_evidence) ... ok
+test_deterministic (test_ledger.Core.test_deterministic) ... ok
+test_summary_not_identifying (test_ledger.Core.test_summary_not_identifying) ... ok
+test_unknown (test_ledger.Core.test_unknown) ... ok
+test_real_stdio (test_ledger.MCP.test_real_stdio) ... Executing <Task pending name='Task-2' coro=<MCP.test_real_stdio() running at /workspace/scratch/a203e718368d/licenseledger-new/tests/test_ledger.py:55> cb=[_run_until_complete_cb() at /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/base_events.py:181] created at /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/runners.py:100> took 0.752 seconds
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+  warnings.warn(
+Processing request of type ListToolsRequest
+Processing request of type CallToolRequest
+Processing request of type CallToolRequest
+ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.813s
+
+OK

@@ -1,0 +1,9 @@
+74569c5673435fb7d5b4a4d10f76cb1393fa53bf74bfd568a69b5fcf14e69141  skills/changebrief/wheels/changebrief_mcp-0.1.0-py3-none-any.whl
+301418415f4c5325310956f51e201425d70b2409634dbb79b9d4a69fc9d529bc  skills/changebrief-skill-0.1.0.zip
+6496591dd5e9254e315d380c12071e4ef2f6ef68554f10bd5d2bdd4d7cd0eb5b  skills/contractdesk/wheels/contractdesk_mcp-0.1.0-py3-none-any.whl
+8ee2976f184cebdc3cf231a7f09bb4aa34f83cbd838274898831eb78423ea1a5  skills/contractdesk-skill-0.1.0.zip
+8026c7d3dcfb661123b4d986d86ab88ded055cb94d9d558becce8e20bb9d5ad6  skills/sbom-rule-ledger/wheels/sbom_rule_ledger-0.1.0-py3-none-any.whl
+a3e577976f13e383e851a0b600e8b45eb5d4d6d2587c601459c44e781dc096d4  skills/sbom-rule-ledger-skill-0.1.0.zip
+74569c5673435fb7d5b4a4d10f76cb1393fa53bf74bfd568a69b5fcf14e69141  wheels/changebrief_mcp-0.1.0-py3-none-any.whl
+6496591dd5e9254e315d380c12071e4ef2f6ef68554f10bd5d2bdd4d7cd0eb5b  wheels/contractdesk_mcp-0.1.0-py3-none-any.whl
+8026c7d3dcfb661123b4d986d86ab88ded055cb94d9d558becce8e20bb9d5ad6  wheels/sbom_rule_ledger-0.1.0-py3-none-any.whl

@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "change_id": "DEMO-0002",
+  "title": "Rotate fictional dashboard label",
+  "owner": "Demo Operations Team",
+  "summary": "Change a sample staging dashboard label in an isolated training environment.",
+  "environment": "staging",
+  "impact_level": "low",
+  "services": ["demo-dashboard"],
+  "maintenance_window": "2027-01-04 08:00–08:30 UTC (fictional)",
+  "communication_plan": "Notify the training team before and after the exercise.",
+  "dependency_review": "none",
+  "risk_notes": "Text-only change. Review layout and readability.",
+  "pre_checks": [{"name": "Baseline screenshot", "expected": "Original label visible", "evidence_ref": "DEMO-EV-01"}],
+  "post_checks": [{"name": "Updated screenshot", "expected": "New label is readable", "evidence_ref": "DEMO-EV-02"}],
+  "rollback": {
+    "approach": "Restore the prior training dashboard label.",
+    "trigger": "Label becomes unreadable.",
+    "owner": "Demo Operations Team",
+    "recovery_target": "Five minutes during exercise"
+  },
+  "reviewer_role": "Training Lead"
+}

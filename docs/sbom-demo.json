@@ -1,0 +1,1 @@
+{"counts": {"allow": 1, "deny": 1, "unknown": 1}, "decision": "deny", "format": "CycloneDX", "schema_version": 1, "total": 3, "warning": "User-supplied claims only; not legal advice or complete SBOM validation."}

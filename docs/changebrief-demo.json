@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "policy_version": "1.0",
+  "change_id": "DEMO-0002",
+  "status": "review_ready_documentation",
+  "approval_granted": false,
+  "required_gap_count": 0,
+  "advisory_count": 0,
+  "findings": [],
+  "limitation": "Documentation completeness only; evidence is unverified and human review is mandatory."
+}

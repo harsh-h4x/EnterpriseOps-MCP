@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240">
+<rect width="960" height="240" rx="18" fill="#101926"/>
+<g transform="translate(42 48)" fill="none" stroke="#6ee7b7" stroke-width="6" stroke-linecap="round">
+<rect x="0" y="25" width="102" height="102" rx="14"/>
+<path d="M23 52h55 M23 74h32 M23 96l17 13 35-37"/>
+<circle cx="51" cy="3" r="3" fill="#6ee7b7"/>
+</g>
+<text x="175" y="100" font-family="system-ui,sans-serif" font-size="45" font-weight="700" fill="#edf6f7">EnterpriseOps MCP</text>
+<text x="178" y="141" font-family="system-ui,sans-serif" font-size="20" fill="#9db4c6">Change readiness · Data contracts · License review</text>
+<text x="178" y="183" font-family="monospace" font-size="16" fill="#6ee7b7">LOCAL / READ-ONLY / EVIDENCE FIRST</text>
+</svg>

@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0",
+  "change_id": "DEMO-0001",
+  "title": "Refresh fictional service documentation",
+  "environment": "production",
+  "impact_level": "unknown"
+}

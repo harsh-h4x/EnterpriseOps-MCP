@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "sbom-rule-ledger"
+version = "0.1.0"
+description = "Offline explicit-policy license inventory for supplied SBOM JSON"
+requires-python = ">=3.11"
+license = "MIT"
+readme = "README.md"
+dependencies = ["mcp>=1.29,<2"]
+authors = [{name="Harsh Sharma"}]
+[project.scripts]
+sbom-rule-ledger = "sbom_rule_ledger.cli:main"
+sbom-rule-ledger-mcp = "sbom_rule_ledger.server:main"
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,11 @@
+[
+  {
+    "record_id": 1,
+    "ready": true
+  },
+  {
+    "record_id": "not-an-integer",
+    "ready": false,
+    "extra": "fictional"
+  }
+]

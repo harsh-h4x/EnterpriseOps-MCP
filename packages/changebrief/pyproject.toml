@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "changebrief-mcp"
+version = "0.1.0"
+description = "Read-only change request documentation readiness assessment for IT and SRE teams"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Harsh Sharma"}]
+dependencies = ["pydantic>=2.11,<3"]
+keywords = ["change-management", "sre", "mcp", "readiness", "it-operations"]
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.29,<2"]
+test = ["mcp>=1.29,<2", "pytest>=8,<10"]
+
+[project.scripts]
+changebrief = "changebrief.cli:main"
+changebrief-mcp = "changebrief.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
