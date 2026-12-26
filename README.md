@@ -2,6 +2,8 @@
 
 # EnterpriseOps MCP Suite
 
+[![CI](https://github.com/harsh-h4x/EnterpriseOps-MCP/actions/workflows/ci.yml/badge.svg)](https://github.com/harsh-h4x/EnterpriseOps-MCP/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/harsh-h4x/EnterpriseOps-MCP?include_prereleases)](https://github.com/harsh-h4x/EnterpriseOps-MCP/releases)
+
 **Three independent Python libraries that give IT agents deterministic decision support.** Each also provides a standalone CLI and local stdio MCP server. Start with supplied synthetic examples. No hosted service, production access, cloud credentials or autonomous actions are required.
 
 | Tool | Job it solves | MCP capabilities |
@@ -31,7 +33,7 @@ Windows PowerShell: use `py -m venv .venv`, replace `.venv/bin/python` with `.\.
 - Validate a fictional record batch: two records, one invalid record, two violations. Diff the next contract: one optional field.
 - Review supplied synthetic CycloneDX inventory: one allowed, one denied, one unknown. Unknown requires review.
 
-[Actual MCP transcript](docs/mcp-demo.txt) records a local Python 3.12/MCP SDK 1.29 test of all five tools after installing the three wheels. Independent installed-wheel test totals: ChangeBrief 38, ContractDesk 10, SBOMRuleLedger 12. Hosted CI and native Windows have not been verified.
+[Actual MCP transcript](docs/mcp-demo.txt) records a local Python 3.12/MCP SDK 1.29 test of all five tools after installing the three wheels. Independent installed-wheel test totals: ChangeBrief 38, ContractDesk 10, SBOMRuleLedger 12. [Hosted CI](https://github.com/harsh-h4x/EnterpriseOps-MCP/actions/runs/51984189463) passed all four Linux/Windows Python 3.11/3.12 jobs, including the real MCP demo. Native Windows testing beyond hosted CI has not been independently verified.
 
 ## Skill packages
 
