@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.harsh-h4x/changebrief",
+  "title": "ChangeBrief",
+  "description": "Read-only change-request documentation readiness review; never grants approval.",
+  "repository": {
+    "url": "https://github.com/harsh-h4x/EnterpriseOps-MCP",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "websiteUrl": "https://github.com/harsh-h4x/EnterpriseOps-MCP/blob/v0.1.0/packages/changebrief/README.md"
+}

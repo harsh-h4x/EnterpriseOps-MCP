@@ -1,5 +1,7 @@
 # ChangeBrief
 
+<!-- mcp-name: io.github.harsh-h4x/changebrief -->
+
 ![ChangeBrief logo](assets/logo.svg)
 
 **Local documentation readiness assessor for IT change reviews.**

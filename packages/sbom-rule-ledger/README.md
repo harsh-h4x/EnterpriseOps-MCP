@@ -1,5 +1,7 @@
 # SBOMRuleLedger
 
+<!-- mcp-name: io.github.harsh-h4x/sbom-rule-ledger -->
+
 A small read-only license inventory helper for enterprise release reviews. Normalize user-supplied SPDX 2.2/2.3 or CycloneDX 1.4–1.6 JSON inventories into deterministic policy results. No SBOM generation, scanning, fetch, dependency resolution, URL access, execution, authentication or legal advice. Not a certified enterprise product.
 
 ## CLI and library

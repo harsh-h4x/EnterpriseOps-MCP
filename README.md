@@ -45,6 +45,10 @@ Windows PowerShell: use `py -m venv .venv`, replace `.venv/bin/python` with `.\.
 
 The independent skills under `skills/` each contain root SKILL.md, installation directions, an MCP config template, MIT license and the corresponding pure-Python wheel. They are ready for owner review as free portable skills; marketplace listing and acceptance are not claimed. User-configured agents retain control over what is sent to a model provider.
 
+## Registry readiness
+
+[Review the three MCP Registry metadata drafts and publishing prerequisites](docs/MCP_REGISTRY.md). No official listing or automatic PyPI installation is claimed.
+
 ## Security boundaries
 
 - MCP handlers take explicit bounded JSON text, never filesystem paths or URLs.

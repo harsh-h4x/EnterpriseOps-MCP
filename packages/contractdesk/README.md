@@ -1,5 +1,7 @@
 # ContractDesk
 
+<!-- mcp-name: io.github.harsh-h4x/contractdesk -->
+
 ![ContractDesk logo](assets/mark.svg)
 
 **Bounded local JSON contract validation and structural drift review.** ContractDesk works with explicit user-supplied records for CI, data operations and MCP integration assistants. It is a preview, not a production certification or replacement for a full JSON Schema validator.
