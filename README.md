@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/harsh-h4x/EnterpriseOps-MCP/actions/workflows/ci.yml/badge.svg)](https://github.com/harsh-h4x/EnterpriseOps-MCP/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/harsh-h4x/EnterpriseOps-MCP?include_prereleases)](https://github.com/harsh-h4x/EnterpriseOps-MCP/releases)
 
-**Three independent Python libraries that give IT agents deterministic decision support.** Each also provides a standalone CLI and local stdio MCP server. Start with supplied synthetic examples. No hosted service, production access, cloud credentials or autonomous actions are required.
+Three Python libraries for reviewing IT change requests, JSON contracts and declared software licenses. Each includes a command-line interface and local stdio MCP server. Run the supplied synthetic examples without a hosted service, production access or cloud credentials; no autonomous actions.
 
 | Tool | Job it solves | MCP capabilities |
 |---|---|---|
