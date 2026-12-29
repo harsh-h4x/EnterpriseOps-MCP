@@ -43,7 +43,7 @@ Windows PowerShell: use `py -m venv .venv`, replace `.venv/bin/python` with `.\.
 
 ## Skill packages
 
-The independent skills under `skills/` each contain root SKILL.md, installation directions, an MCP config template, MIT license and the corresponding pure-Python wheel. They are ready for owner review as free portable skills; marketplace listing and acceptance are not claimed. User-configured agents retain control over what is sent to a model provider.
+The independent skills under `skills/` each contain root SKILL.md, installation directions, an MCP config template, MIT license and the corresponding pure-Python wheel. They are distributed as free portable skills; marketplace listing and acceptance have not been verified. User-configured agents retain control over what is sent to a model provider.
 
 ## Registry readiness
 
@@ -55,4 +55,6 @@ The independent skills under `skills/` each contain root SKILL.md, installation 
 - The CLI reads only explicit local inputs; use regular files under your control.
 - Outputs are deterministic and designed to minimize unnecessary data exposure, not to guarantee private processing. Do not supply secret or sensitive data to an agent.
 - No network scanning, remote access, remediation, shell execution, remote tool calls, or changes to production.
-- These are MIT-licensed early previews, not enterprise-certified products. AI-assisted development; human owner review and independent operational validation are recommended.
+- These are MIT-licensed early previews, not enterprise-certified products. Development used AI assistance. Independent operational validation is still outstanding.
+
+**Verification checked 29 December 2026:** [4/4 CI jobs passed](https://github.com/harsh-h4x/EnterpriseOps-MCP/actions/runs/52415655934) for Linux and Windows Python 3.11/3.12 wheel installation and MCP demo jobs. This records the tested revision, not a new production-readiness certification.
