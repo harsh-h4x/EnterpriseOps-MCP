@@ -2,7 +2,7 @@
 
 # EnterpriseOps MCP Suite
 
-[![CI](https://github.com/harsh-h4x/EnterpriseOps-MCP/actions/workflows/ci.yml/badge.svg)](https://github.com/harsh-h4x/EnterpriseOps-MCP/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/harsh-h4x/EnterpriseOps-MCP?include_prereleases)](https://github.com/harsh-h4x/EnterpriseOps-MCP/releases)
+[![CI](https://github.com/harsh-h4x/EnterpriseOps-MCP/actions/workflows/ci.yml/badge.svg)](https://github.com/harsh-h4x/EnterpriseOps-MCP/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/harsh-h4x/EnterpriseOps-MCP?include_prereleases)](https://github.com/harsh-h4x/EnterpriseOps-MCP/releases) [![M8ven verification status](https://m8ven.ai/badge/mcp/harsh-h4x/enterpriseops-mcp?variant=verified)](https://m8ven.ai/mcp/harsh-h4x/enterpriseops-mcp?s=readme)
 
 Three Python libraries for reviewing IT change requests, JSON contracts and declared software licenses. Each includes a command-line interface and local stdio MCP server. Run the supplied synthetic examples without a hosted service, production access or cloud credentials; no autonomous actions.
 
